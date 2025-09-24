@@ -1,0 +1,54 @@
+.main{
+    margin-top: 100px;
+    margin-left: 300px;
+}
+.tracking-container{
+    width :900px;
+    
+}
+.orders{
+    
+    color: rgb(14, 108, 166);
+}
+.arriving-date{
+    margin-top: 30px;
+    font-weight: 700;
+    font-size: 22px;
+}
+.order-item-name{
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+.item-image{
+    width: 100px;
+    height: 150px;
+    margin-left: 20px;
+    margin-top: 25px;
+}
+.tracking-route{
+    margin-top: 25px;
+}
+.tracking-route-title{
+    display: flex;
+    justify-content: space-between;
+}
+.track{
+    font-size: 18px;
+    font-weight: 700;
+}
+.current-status{
+    color: green;
+}
+.tracking-route-line{
+    margin-top: 10px;
+    border: 1px solid rgb(202, 192, 192);
+    height: 30px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+.preparing{
+    background-color: rgb(86, 219, 29);
+    width: 50%;
+    height: 100%;
+    border-radius: 30px;
+}

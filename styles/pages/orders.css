@@ -1,0 +1,92 @@
+
+.main{
+    align-self: center;
+    margin-top: 100px;
+    margin-left: 300px;
+}
+.orders{
+    
+    font-size: 23px;
+    font-weight: 700;
+}
+.order-items-container{
+    display:flex;
+    flex-direction: column;
+    width: 850px;
+    height: auto;
+    border: 1px solid rgb(239, 236, 217);
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 30px;
+    margin-top: 30px;
+}
+.place-order-container{
+    background-color: rgb(241, 239, 239);
+    padding: 20px;
+    padding-left: 25px;
+}
+
+.place-order-id{
+    text-align: left;
+}
+.title-row{
+    margin-top: 30px;
+}
+.order-items-row{
+    display: grid;
+    grid-template-columns: 150px 1fr 300px;/*150px 1fr 250px*/
+    
+}
+.item-image{
+    width: 100px;
+    height: 150px;
+    margin-left: 20px;
+}
+.item-name{
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.item-arriving-date{
+
+    margin-bottom: 3px;
+}
+.item-quantity{
+
+    margin-bottom: 15px;
+}
+.buy-icon{
+    width: 20px;
+    height: 20px;
+}
+.buy-btn{
+    width: 150px;
+    background-color: rgb(247, 198, 2);
+    border: none;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 7px;
+    transition: background-color 0.15s;
+}
+.buy-btn:hover{
+    background-color: rgb(185, 135, 20);
+}
+.buyBtn-span{
+    margin-left: 8px;
+}
+.trackPackage-btn{
+    border: none;
+    background-color: rgb(253, 250, 250);
+    width: 230px;
+    height: 40px;
+    border-radius: 8px;
+    padding:7px 20px;
+    font-size: 17px;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    transition: baclground-color 0.15s;
+}
+.trackPackage-btn:hover{
+    background-color: rgb(232, 217, 217);
+}

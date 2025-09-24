@@ -1,0 +1,93 @@
+
+.products-grid-container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    
+}
+.item-container{
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(240, 221, 172, 0.873);
+    border-bottom: 1px solid rgba(240, 221, 172, 0.873);
+    padding-bottom: 30px;
+}
+.item-box{
+
+}
+.item-image{
+    /*add flex to make image look great. it makes image expand*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+   margin-bottom: 10px;
+}
+.product-image{
+    
+    max-width: 100%;
+    max-height: 100%; 
+    object-fit: cover;
+    /*object-position: center;*/
+    
+}
+.item-description-info{
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+.description{
+    height: 100px;
+    margin-bottom: 5px;
+}
+.rating{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.rating-image{
+    width: 100px;
+    margin-right: 10px;
+}
+.rating-count{
+    font-size: 14px;
+    color: rgb(11, 105, 200);
+    margin-top: 10px;
+}
+.item-price{
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.item-quantity{
+    width: 45px;
+    height: 30px;
+    font-size: large;
+    border-radius: 8px;
+    border: 1px solid rgb(182, 172, 172);
+    background-color: rgb(241, 239, 228);
+    cursor: pointer;
+}
+.addToCartBtn{
+    width: 200px;
+    padding: 10px;
+    background-color: rgb(246, 238, 6);
+    border-radius: 30px;
+    border: none;
+    align-self: center;
+    cursor: pointer;
+}
+.addToCartBtn:hover{
+    background-color: rgb(233, 204, 14);
+}
+.added-to-cart{
+
+    margin-left: 10px;
+    display: inline;  
+    opacity: 0; 
+}
+.added-icon{
+    width: 18px;
+    height: 18px;
+    
+}
+.display-added{
+        opacity: 1;
+}
